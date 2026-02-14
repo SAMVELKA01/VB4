@@ -19,4 +19,6 @@ Aucune installation n'est requise. Ce projet ne nécessite ni `npm` ni compilate
 
 1. Clonez le dépôt :
    ```bash
-   git clone [https://github.com/votre-utilisateur/modern-todo-js.git](https://github.com/votre-utilisateur/modern-todo-js.git)
+   git clone [https://github.com/SAMVELKA01/VB4.git]
+
+2. lien github pages : https://samvelka01.github.io/VB4/
