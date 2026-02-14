@@ -2,8 +2,7 @@
 
 Une application de gestion de tâches élégante et performante, conçue exclusivement avec les technologies web natives (**HTML5, CSS3, JavaScript**).
 
-!(https://raw.githubusercontent.com/mdn/todo-canvas/master/todo-list.png)
-*(Note : Remplacez par une capture d'écran de votre application une fois terminée)*
+
 
 ## ✨ Fonctionnalités
 
